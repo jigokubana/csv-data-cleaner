@@ -72,7 +72,3 @@ Order ID,Order Date,Product Category,Quantity,Order Amount,City
 - The standard-library script treats unparseable numbers as missing. A numeric column with no valid values stays empty.
 - The pandas script expects numeric quantities. It reads amounts as text even when every value looks numeric, then removes spaces and replaces decimal commas with periods before converting to numbers.
 - Both scripts use floating-point amounts for data preparation. Rounding for financial accounting is outside the scope of this example.
-
-## Project context
-
-The author implemented both scripts with AI-assisted guidance and review. Codex prepared the documentation and the standard-library regression tests.
